@@ -1,0 +1,6 @@
+{
+  "name": "Candidate Profile",
+  "description": "Candidate requirement profile view displaying personal info, contact verification, and resume details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
